@@ -158,7 +158,7 @@ zabbix可以通过zabbix-java-gateway来查询远程机器的JMX数据信息.
 ![item-jmx-config](attachment/img/monitor/item-jmx-config.png)
 
 	其中, Type配置为"JMX Agent", key配置为`jmx[<objectName>,<attribute name>]`的格式.
-	这里,提供一个shell脚本, 可验证Item中key配置是否正确. [zabbix_jmx_get](https://github.com/18965050/zabbix/blob/master/zabbix_jmx_get.sh,"zabbix_jmx_get")
+	这里,提供一个shell脚本, 可验证Item中key配置是否正确. [zabbix_jmx_get](https://github.com/18965050/zabbix/blob/master/zabbix_jmx_get.sh)
 
 	使用方式如下:
 	```shell
